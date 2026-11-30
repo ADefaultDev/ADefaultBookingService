@@ -1,8 +1,9 @@
 package com.adefaultdev.adefaultbookingservice.repository;
 
+import com.adefaultdev.adefaultbookingservice.entity.User;
 import org.springframework.data.jpa.repository.JpaRepository;
 import org.springframework.stereotype.Repository;
-import com.adefaultdev.adefaultbookingservice.entity.User;
+
 import java.util.Optional;
 
 /**
